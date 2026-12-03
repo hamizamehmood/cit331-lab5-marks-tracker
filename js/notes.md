@@ -8,3 +8,8 @@
 | C4 | ... | ... |
 | C5 | ... | ... |
 | Order of D1 to D5 | ... | ... |
+D1: round 0
+D2: round 1
+D3: round 2
+D5: this runs first
+D4: this runs later 
