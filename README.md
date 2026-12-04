@@ -17,4 +17,8 @@ HTML5, CSS3 and JavaScript. No frameworks.
  
 ## Author
  
+<<<<<<< HEAD
 HAMIZA MEHMOOD, Roll No. 0032
+=======
+HAMIZA MEHMOOD, Roll No. 0032
+>>>>>>> task6-storage
