@@ -17,4 +17,4 @@ HTML5, CSS3 and JavaScript. No frameworks.
  
 ## Author
  
-Your Name, Roll No. 0032
+HAMIZA MEHMOOD, Roll No. 0032
